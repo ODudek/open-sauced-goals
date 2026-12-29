@@ -1,15 +1,21 @@
 [
   {
+    "full_name": "jilleb/lg-moi3-hmi-plus",
+    "stargazers_count": 231,
+    "open_issues_count": 43,
+    "forks_count": 28
+  },
+  {
     "full_name": "microsoft/TokenEconomizer",
-    "stargazers_count": 9694,
-    "open_issues_count": 51,
-    "forks_count": 709
+    "stargazers_count": 9776,
+    "open_issues_count": 68,
+    "forks_count": 723
   },
   {
     "full_name": "magnitudedev/magnitude",
-    "stargazers_count": 25060,
-    "open_issues_count": 191,
-    "forks_count": 2123
+    "stargazers_count": 25990,
+    "open_issues_count": 159,
+    "forks_count": 2225
   },
   {
     "full_name": "parentguard-app/releases",
@@ -25,9 +31,9 @@
   },
   {
     "full_name": "multica-ai/multica",
-    "stargazers_count": 61735,
-    "open_issues_count": 2460,
-    "forks_count": 8116
+    "stargazers_count": 62178,
+    "open_issues_count": 2426,
+    "forks_count": 8174
   },
   {
     "full_name": "flint-ide/extensions",
@@ -38,128 +44,128 @@
   {
     "full_name": "flint-ide/flint",
     "stargazers_count": 1,
-    "open_issues_count": 0,
+    "open_issues_count": 3,
     "forks_count": 0
   },
   {
     "full_name": "malisper/pgrust",
-    "stargazers_count": 6944,
-    "open_issues_count": 126,
-    "forks_count": 297
+    "stargazers_count": 6970,
+    "open_issues_count": 148,
+    "forks_count": 305
   },
   {
     "full_name": "rustdesk/rustdesk",
-    "stargazers_count": 137484,
-    "open_issues_count": 281,
-    "forks_count": 22741
+    "stargazers_count": 138296,
+    "open_issues_count": 314,
+    "forks_count": 22883
   },
   {
     "full_name": "surrealdb/surrealdb",
-    "stargazers_count": 33483,
-    "open_issues_count": 491,
-    "forks_count": 1430
+    "stargazers_count": 33491,
+    "open_issues_count": 493,
+    "forks_count": 1431
   },
   {
     "full_name": "Armur-Ai/Pentest-Swarm-AI",
-    "stargazers_count": 3823,
-    "open_issues_count": 23,
-    "forks_count": 760
+    "stargazers_count": 3879,
+    "open_issues_count": 24,
+    "forks_count": 769
   },
   {
     "full_name": "NandhaKishorM/laya",
-    "stargazers_count": 36512,
-    "open_issues_count": 127,
-    "forks_count": 3267
+    "stargazers_count": 36569,
+    "open_issues_count": 121,
+    "forks_count": 3273
   },
   {
     "full_name": "cloudflare/security-audit-skill",
-    "stargazers_count": 90133,
-    "open_issues_count": 62,
-    "forks_count": 6216
+    "stargazers_count": 90935,
+    "open_issues_count": 94,
+    "forks_count": 6287
   },
   {
     "full_name": "abue-ammar/tinycast",
-    "stargazers_count": 10991,
-    "open_issues_count": 3,
-    "forks_count": 730
+    "stargazers_count": 11188,
+    "open_issues_count": 4,
+    "forks_count": 749
   },
   {
     "full_name": "ai-dynamo/dynamo",
-    "stargazers_count": 8768,
-    "open_issues_count": 2230,
-    "forks_count": 2075
+    "stargazers_count": 8787,
+    "open_issues_count": 2264,
+    "forks_count": 2092
   },
   {
     "full_name": "pola-rs/polars",
-    "stargazers_count": 40898,
-    "open_issues_count": 3049,
-    "forks_count": 3345
+    "stargazers_count": 40944,
+    "open_issues_count": 3071,
+    "forks_count": 3362
   },
   {
     "full_name": "apache/iggy",
-    "stargazers_count": 5474,
-    "open_issues_count": 156,
+    "stargazers_count": 5483,
+    "open_issues_count": 153,
     "forks_count": 583
   },
   {
     "full_name": "stalwartlabs/stalwart",
-    "stargazers_count": 17196,
-    "open_issues_count": 29,
-    "forks_count": 1167
+    "stargazers_count": 17345,
+    "open_issues_count": 27,
+    "forks_count": 1171
   },
   {
     "full_name": "debpalash/VoiceStudio",
-    "stargazers_count": 135371,
-    "open_issues_count": 5,
-    "forks_count": 15173
+    "stargazers_count": 137435,
+    "open_issues_count": 8,
+    "forks_count": 15424
   },
   {
     "full_name": "jamiepine/voicebox",
-    "stargazers_count": 63674,
-    "open_issues_count": 532,
-    "forks_count": 8097
+    "stargazers_count": 64002,
+    "open_issues_count": 535,
+    "forks_count": 8138
   },
   {
     "full_name": "1jehuang/jcode",
-    "stargazers_count": 24026,
-    "open_issues_count": 1266,
-    "forks_count": 2800
+    "stargazers_count": 24242,
+    "open_issues_count": 1645,
+    "forks_count": 2834
   },
   {
     "full_name": "JetBrains/go-modern-guidelines",
-    "stargazers_count": 4056,
+    "stargazers_count": 4063,
     "open_issues_count": 11,
-    "forks_count": 138
+    "forks_count": 139
   },
   {
     "full_name": "Pumpkin-MC/Pumpkin",
-    "stargazers_count": 13381,
-    "open_issues_count": 608,
-    "forks_count": 1123
+    "stargazers_count": 13444,
+    "open_issues_count": 611,
+    "forks_count": 1135
   },
   {
     "full_name": "kubernetes-sigs/kueue",
-    "stargazers_count": 3302,
-    "open_issues_count": 1019,
-    "forks_count": 1008
+    "stargazers_count": 3305,
+    "open_issues_count": 1030,
+    "forks_count": 1016
   },
   {
     "full_name": "Nutlope/hallmark",
-    "stargazers_count": 72640,
-    "open_issues_count": 101,
-    "forks_count": 4224
+    "stargazers_count": 73505,
+    "open_issues_count": 103,
+    "forks_count": 4317
   },
   {
     "full_name": "serenedb/serenedb",
     "stargazers_count": 1159,
-    "open_issues_count": 1613,
+    "open_issues_count": 1122,
     "forks_count": 96
   },
   {
     "full_name": "DeusData/codebase-memory-mcp",
-    "stargazers_count": 50365,
-    "open_issues_count": 502,
-    "forks_count": 4185
+    "stargazers_count": 50449,
+    "open_issues_count": 611,
+    "forks_count": 4202
   },
   {
     "full_name": "ClickHouse/ClickCannon",
@@ -169,14 +175,8 @@
   },
   {
     "full_name": "rohitg00/agentmemory",
-    "stargazers_count": 31112,
-    "open_issues_count": 294,
-    "forks_count": 2793
-  },
-  {
-    "full_name": "rtk-ai/rtk",
-    "stargazers_count": 91096,
-    "open_issues_count": 1804,
-    "forks_count": 5925
+    "stargazers_count": 31174,
+    "open_issues_count": 282,
+    "forks_count": 2807
   }
 ]
